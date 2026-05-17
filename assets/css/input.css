@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@source "../../**/*.php";
+
+@theme {
+  --color-primary: #00236f;
+  --color-on-primary: #ffffff;
+  --color-secondary-fixed: #e1e2e4;
+  --color-surface-container-high: #e9e7ef;
+  --color-surface: #faf8ff;
+  --color-tertiary: #4b1c00;
+  --color-error-container: #ffdad6;
+  --color-background: #faf8ff;
+  --color-on-background: #1a1b21;
+  --color-surface-variant: #e3e1e9;
+  --color-outline-variant: #c5c5d3;
+  --color-on-surface: #1a1b21;
+  --color-on-surface-variant: #444651;
+  --color-secondary-container: #dee0e2;
+  --color-surface-container: #eeedf4;
+  --color-surface-container-low: #f4f3fa;
+  --color-primary-fixed: #dce1ff;
+  --color-primary-fixed-dim: #b6c4ff;
+  --color-inverse-surface: #2f3036;
+  --color-on-tertiary-fixed: #341100;
+  --color-inverse-primary: #b6c4ff;
+  --color-surface-container-highest: #e3e1e9;
+  --color-primary-container: #1e3a8a;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-success: #15803d;
+  --color-on-success: #ffffff;
+
+  --spacing-gutter: 24px;
+  --spacing-stack-lg: 32px;
+  --spacing-stack-md: 16px;
+  --spacing-stack-sm: 8px;
+
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+
+  --font-display: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-label: 'Inter', sans-serif;
+
+  --text-display: 2.25rem;
+  --text-display--line-height: 1.2;
+  --text-display--font-weight: 700;
+
+  --text-headline-lg: 1.75rem;
+  --text-headline-lg--line-height: 1.2;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-md: 1.25rem;
+  --text-headline-md--line-height: 1.2;
+  --text-headline-md--font-weight: 600;
+
+  --text-body-md: 1rem;
+  --text-body-md--line-height: 1.5;
+
+  --text-body-sm: 0.875rem;
+  --text-body-sm--line-height: 1.5;
+
+  --text-label-md: 0.875rem;
+  --text-label-md--font-weight: 500;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--font-weight: 500;
+}
