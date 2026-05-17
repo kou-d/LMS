@@ -41,27 +41,49 @@
 ```text
 qltv/
 ├── admin/              # Hệ thống quản lý dành cho Thủ thư/Admin
-│   ├── includes/       # Các thành phần giao diện dùng chung (Sidebar, Topbar)
+│   ├── activities/     # Nhật ký hoạt động của quản trị viên và hệ thống
 │   ├── books/          # Module quản lý đầu sách và bản sao
 │   ├── categories/     # Quản lý danh mục phân loại sách
-│   ├── users/          # Quản lý hồ sơ độc giả và thẻ thành viên
-│   ├── transactions/   # Điều hành mượn/trả và yêu cầu gia hạn
+│   ├── includes/       # Các thành phần giao diện dùng chung (Sidebar, Topbar)
+│   ├── publishers/     # Quản lý thông tin nhà xuất bản
 │   ├── reports/        # Trung tâm phân tích và xuất dữ liệu báo cáo
+│   ├── transactions/   # Điều hành mượn/trả và yêu cầu gia hạn
+│   ├── users/          # Quản lý hồ sơ độc giả và thẻ thành viên
+│   ├── index.php       # Dashboard điều hành tổng quan
 │   ├── search.php      # Công cụ tìm kiếm toàn cục dành cho Admin
-│   └── index.php       # Dashboard điều hành tổng quan
+│   └── test_session.php # Script kiểm tra phiên làm việc (Session)
 ├── api/                # Các API Endpoint xử lý AJAX (Giỏ hàng, Thông báo, Đặt chỗ)
+├── assets/             # Lưu trữ tài nguyên tĩnh (Static Assets)
+│   ├── css/            # Các tệp stylesheet CSS (bao gồm index.css)
+│   ├── img/            # Hình ảnh tĩnh sử dụng trên giao diện
+│   └── js/             # Script xử lý tương tác phía client (Javascript)
 ├── auth/               # Module bảo mật và xác thực người dùng
+│   ├── forgot_password.php # Khôi phục mật khẩu (Gửi mã qua Email bằng PHPMailer)
+│   ├── login.php       # Giao diện Đăng nhập hệ thống
+│   ├── logout.php      # Đăng xuất và dọn dẹp dữ liệu phiên làm việc
+│   └── register.php    # Form Đăng ký tài khoản độc giả mới
+├── config/             # Thông số cấu hình kết nối Database & Hệ thống
 ├── includes/           # Thư viện dùng chung cho toàn bộ hệ thống
 │   ├── public_navbar.php # Thanh điều hướng tập trung cho trang Public
 │   ├── public_footer.php # Chân trang chuẩn hóa
 │   ├── functions.php     # Thư viện logic nghiệp vụ tập trung
 │   └── header_meta.php   # Cấu hình Design Tokens & Tailwind
-├── public/             # Các trang tương tác công cộng
-├── reader/             # Khu vực dành riêng cho độc giả đã đăng nhập
-├── vendor/             # Thư viện bên thứ ba (PHPMailer, SimpleXLSXGen...)
-├── config/             # Thông số cấu hình Database & Hệ thống
-├── uploads/            # Lưu trữ dữ liệu hình ảnh (Bìa sách, Avatar)
-├── diag.php            # Công cụ chẩn đoán trạng thái hệ thống
+├── node_modules/       # Thư viện và dependencies cài đặt qua npm
+├── public/             # Các trang tương tác công cộng hiển thị cho Độc giả
+├── reader/             # Khu vực dành riêng cho độc giả đã đăng nhập (Quản lý hồ sơ, thẻ)
+├── scratch/            # Không gian lưu trữ tạm thời các file test, nháp
+├── src/                # Mã nguồn gốc hoặc thành phần chưa qua build
+├── tools/              # Các công cụ và script hỗ trợ quá trình phát triển
+├── uploads/            # Lưu trữ dữ liệu tải lên của hệ thống (Bìa sách, Avatar)
+├── vendor/             # Thư viện PHP bên thứ 3 quản lý bằng Composer (PHPMailer...)
+├── composer.json       # Tệp cấu hình thư viện và dependencies của PHP
+├── composer.lock       # Khóa phiên bản cụ thể cho các thư viện Composer
+├── package.json        # Cấu hình dự án npm và các script Node.js (DevDependencies)
+├── package-lock.json   # Khóa phiên bản cụ thể cho các thư viện npm
+├── tailwind.config.js  # Tệp định nghĩa cấu hình, custom theme cho Tailwind CSS
+├── debug_redirect.log  # File log ghi nhận lịch sử lỗi và debug hệ thống
+├── diag.php            # Công cụ chẩn đoán trạng thái môi trường và kết nối DB
+├── README.md           # Tài liệu hướng dẫn (Tệp này)
 └── index.php           # Cổng vào trang chủ (Landing Page)
 ```
 
@@ -80,10 +102,11 @@ qltv/
 
 ## 📝 Liên Hệ & Hỗ Trợ
 
-- **Phát triển**: [Tên của bạn/Đơn vị]
+- **Phát triển**: Trần Đăng Khôi (kou-d)
 - **Email**: tdkhoii.018@gmail.com
 - **Số điện thoại**: +84 0918646030
 - **Địa chỉ**: 64 Trần Chiên, Cái Răng, Cần Thơ (Đại học Tây Đô)
+- **GitHub**: [https://github.com/kou-d/LMS](https://github.com/kou-d/LMS)
 
 ---
 *© 2026 Library OS. Giải pháp công nghệ hiện đại cho tri thức tương lai.*
